@@ -35,16 +35,13 @@
 
 ---
 
-### 📌 Featured Projects
+<!-- FEATURED PROJECTS -->
+<div align="center">
+  <a href="https://github.com/Dilshad1234-alam">
+    <img src="./assets/project.svg" width="100%" alt="Featured Projects" />
+  </a>
+</div>
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[Creators Kit](https://github.com/Dilshad1234-alam)** | Full-stack production platform with secure authentication, OTP verification, and Hostinger SMTP integration. | `Next.js` `MERN` `SMTP` |
-| **[Wedding Studio](https://github.com/Dilshad1234-alam)** | Photography studio website with dynamic showcase pages, custom MongoDB gallery schemas, and inline YouTube players. | `Next.js` `MongoDB` `Tailwind` |
-| **[Snitch E-Commerce](https://github.com/Dilshad1234-alam)** | Full-stack e-commerce platform with role-based access, payments, cart, wishlist, and seller management. | `MERN` `Redux` `Tailwind` |
-| **[Hotel Management](https://github.com/Dilshad1234-alam)** | Comprehensive hotel booking platform with JWT auth, property listing uploads, and reservation management. | `MERN` `JWT` `Cloudinary` |
-
----
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Dilshad1234-alam&show_icons=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=6ee7b7&border_color=21262d&border_radius=12&count_private=true" width="49%" />
