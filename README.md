@@ -41,11 +41,6 @@
 <br/><br/>
 
 
-<!-- STREAK STATS -->
-<img src="https://streak-stats.demolab.com?user=Dilshad1234-alam&background=11131A&border=262933&stroke=262933&ring=6EE7B7&fire=6EE7B7&currStreakLabel=FFFFFF&sideLabels=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=6B7280&border_radius=16" width="65%" />
-
-<br/><br/>
-
 <!-- BUILDER FOCUS & STATUS BENTO -->
 <img src="./assets/metrics-bento.svg" width="100%" alt="Builder Focus and Status" />
 
