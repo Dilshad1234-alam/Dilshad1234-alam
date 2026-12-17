@@ -1,82 +1,64 @@
-###  About Me:
+<div align="center">
 
-- 🔭 I'm currently working on building scalable MERN & Next.js applications (`creatorskithub.com`)
-- 🌱 I'm currently learning **Advanced System Design & Backend Architecture**
-- 💬 Ask me about **React, Node.js, Express, MongoDB, & Next.js**
-- 📫 How to reach me: **dmd68699@gmail.com**
-- ⚡ Fun fact: *"First, solve the problem. Then, write the code."*
+<!-- HERO BANNER -->
+<img src="./assets/hero.svg" width="100%" alt="Dilshad Alam" />
 
----
+<br/><br/>
 
-###  Socials:
+<!-- ABOUT BENTO GRID -->
+<img src="./assets/about-bento.svg" width="100%" alt="About Dilshad Alam" />
 
-<div align="left">
+<br/><br/>
 
-<a href="https://linkedin.com/in/dilshad-alam">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<!-- TECH STACK -->
+<img src="./assets/stack.svg" width="100%" alt="Tech Stack" />
 
-<a href="https://github.com/Dilshad1234-alam">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<br/><br/>
 
-<a href="mailto:dmd68699@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<!-- SOCIAL PILL BUTTONS -->
+<p align="center">
+  <a href="https://github.com/Dilshad1234-alam">
+    <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white&logoSize=auto" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/dilshad-alam">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:dmd68699@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://creatorskithub.com">
+    <img src="https://img.shields.io/badge/Creators_Kit-1f2937?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-###  Tech Stack:
+### 📌 Featured Projects
 
-<div align="left">
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[Creators Kit](https://github.com/Dilshad1234-alam)** | Full-stack production platform with secure authentication, OTP verification, and Hostinger SMTP integration. | `Next.js` `MERN` `SMTP` |
+| **[Wedding Studio](https://github.com/Dilshad1234-alam)** | Photography studio website with dynamic showcase pages, custom MongoDB gallery schemas, and inline YouTube players. | `Next.js` `MongoDB` `Tailwind` |
+| **[Snitch E-Commerce](https://github.com/Dilshad1234-alam)** | Full-stack e-commerce platform with role-based access, payments, cart, wishlist, and seller management. | `MERN` `Redux` `Tailwind` |
+| **[Hotel Management](https://github.com/Dilshad1234-alam)** | Comprehensive hotel booking platform with JWT auth, property listing uploads, and reservation management. | `MERN` `JWT` `Cloudinary` |
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,tailwind,nodejs,express,mongodb,git,github,vscode,postman" />
+---
 
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Dilshad1234-alam&show_icons=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&icon_color=6ee7b7&border_color=21262d&border_radius=12&count_private=true" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dilshad1234-alam&layout=compact&bg_color=0d1117&title_color=ffffff&text_color=8b949e&border_color=21262d&border_radius=12" width="49%" />
 </div>
 
----
+<br/>
 
-###  GitHub Status & Metrics:
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dilshad1234-alam&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dilshad1234-alam&layout=compact&theme=radical&hide_border=true" width="48%" />
-</p>
-
-<p align="left">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBmO2VDrtoza-hV-I2kPBbmTY1cgGJpr1TutO7IvA3hJvQee6aArCCTKs&s=10" width="98%" />
-</p>
-
----
-
-###  Contribution Streak:
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=Dilshad1234-alam&theme=radical&hide_border=true" />
-</p>
-
----
-
-###  GitHub Trophies:
-
-<div align="left">
-
-<img src="https://cdn-learn.adafruit.com/assets/assets/000/112/625/medium800/programming_GFP_GitHub_profile_trophy_header.png?1656192538"/>
-
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Dilshad1234-alam&background=0D1117&border=21262D&stroke=21262D&ring=6EE7B7&fire=6EE7B7&currStreakLabel=FFFFFF&sideLabels=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=6B7280&border_radius=12" />
 </div>
 
-###  Featured Projects:
+<br/>
 
-- **[Creators Kit](https://github.com/Dilshad1234-alam)**: Full-stack production platform with secure authentication, OTP verification, and Hostinger SMTP integration. (`Next.js`, `MERN`, `Hostinger SMTP`)
-- **[Wedding Studio](https://github.com/Dilshad1234-alam)**: Photography studio website featuring dynamic showcase pages, custom MongoDB gallery schemas, and inline YouTube video players. (`Next.js`, `MongoDB`, `Tailwind CSS`)
-- **[Snitch E-Commerce](https://github.com/Dilshad1234-alam)**: Full-stack e-commerce platform featuring role-based access, secure payments, cart, wishlist, and seller management. (`MERN`, `Redux`, `Tailwind CSS`)
-- **[Hotel Management](https://github.com/Dilshad1234-alam)**: Comprehensive hotel booking platform with secure authentication, property listing uploads, and reservation management. (`MERN`, `JWT`, `Cloudinary`)
-
-
----
-
-<div align="left">
-<img src="https://komarev.com/ghpvc/?username=Dilshad1234-alam&label=Profile%20Views&color=00d4ff&style=flat-square"/>
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Dilshad1234-alam&label=Profile%20Views&color=0d1117&style=flat-square"/>
 </div>
