@@ -1,0 +1,75 @@
+<svg width="900" height="248" viewBox="0 0 900 248" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="stLeft" cx="20%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#1e3a5f" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#11131a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="stRight" cx="80%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#5a1e3e" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#11131a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="stBottom" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#1b3b2f" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#11131a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  
+  <rect x="0" y="0" width="441" height="126" rx="16" fill="#11131a" />
+  <rect x="0" y="0" width="441" height="126" rx="16" fill="url(#stLeft)" />
+  <rect x="0.5" y="0.5" width="440" height="125" rx="15.5" stroke="#ffffff" stroke-opacity="0.1" />
+  <text x="24" y="28" fill="#6b7280" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="10.5" font-weight="600" letter-spacing="3">GITHUB STATS</text>
+
+  <text x="24" y="64" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="24" font-weight="700">72</text>
+  <text x="24" y="82" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5">Commits (1y)</text>
+
+  <text x="148" y="64" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="24" font-weight="700">2</text>
+  <text x="148" y="82" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5">Pull Requests</text>
+
+  <text x="268" y="64" fill="#6ee7b7" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="24" font-weight="700">98</text>
+  <text x="268" y="82" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5">Contributions</text>
+
+  <text x="24" y="108" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">0 Stars · 0 Issues · Active @Dilshad1234-alam</text>
+
+  
+  <rect x="459" y="0" width="441" height="126" rx="16" fill="#11131a" />
+  <rect x="459" y="0" width="441" height="126" rx="16" fill="url(#stRight)" />
+  <rect x="459.5" y="0.5" width="440" height="125" rx="15.5" stroke="#ffffff" stroke-opacity="0.1" />
+  <text x="483" y="28" fill="#6b7280" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="10.5" font-weight="600" letter-spacing="3">TOP LANGUAGES</text>
+
+  
+  <rect x="483" y="42" width="393" height="8" rx="4" fill="#ffffff" fill-opacity="0.08" />
+  <rect x="483" y="42" width="387" height="8" rx="4" fill="#6ee7b7" />
+
+  <text x="483" y="74" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12.5" font-weight="600">● JavaScript  98.57%</text>
+  <text x="685" y="74" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12">● Python  0.46%</text>
+
+  <text x="483" y="96" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12">● CSS  0.37%</text>
+  <text x="685" y="96" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12">● HTML  0.31%</text>
+
+  <text x="483" y="116" fill="#9ca3af" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5">● SCSS  0.16% · TypeScript  0.12%</text>
+
+  
+  <rect x="0" y="142" width="900" height="106" rx="16" fill="#11131a" />
+  <rect x="0" y="142" width="900" height="106" rx="16" fill="url(#stBottom)" />
+  <rect x="0.5" y="142.5" width="899" height="105" rx="15.5" stroke="#ffffff" stroke-opacity="0.1" />
+  <text x="24" y="168" fill="#6b7280" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="10.5" font-weight="600" letter-spacing="3">CONTRIBUTION STREAK</text>
+
+  
+  <text x="150" y="206" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="26" font-weight="700">98</text>
+  <text x="150" y="224" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5">Total Contributions</text>
+
+  
+  <line x1="300" y1="184" x2="300" y2="230" stroke="#ffffff" stroke-opacity="0.08" />
+
+  
+  <text x="450" y="206" text-anchor="middle" fill="#6ee7b7" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="28" font-weight="800">4</text>
+  <text x="450" y="224" text-anchor="middle" fill="#e5e7eb" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5" font-weight="600">Current Streak (Dec 14–17)</text>
+
+  
+  <line x1="600" y1="184" x2="600" y2="230" stroke="#ffffff" stroke-opacity="0.08" />
+
+  
+  <text x="750" y="206" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="26" font-weight="700">5</text>
+  <text x="750" y="224" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5">Longest Streak (Dec 1–5)</text>
+</svg>
